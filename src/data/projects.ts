@@ -89,7 +89,7 @@ export const projects: Project[] = [
     highlights: ["Academic Publishing Gateway", "Continuous Git Deployments"]
   },
   {
-    id: 4,
+    id: 7,
     title: "IoT Schematic Canvas & Firmware Validator",
     version: "v1.0.0",
     projectNumber: "04/07",
@@ -167,11 +167,12 @@ export const projects: Project[] = [
     ],
     demoUrl: "https://github.com/helloSayanDeb/BIPSS",
     githubUrl: "https://github.com/helloSayanDeb/BIPSS",
+    isPrivate: true,
     highlights: ["Biomedical Sensor Fusion", "Android GATT Engine"]
   },
   {
-    id: 7,
-    title: "Mutual Fund Diversification Simulator",
+    id: 4,
+    title: "ArthaDvisor",
     version: "v1.0.0",
     projectNumber: "07/07",
     issueTag: "CHAPTER 07 // QUANT & FINTECH",
@@ -192,8 +193,8 @@ export const projects: Project[] = [
       { label: "Computation", value: "Client-Side" },
       { label: "Metrics", value: "Sharpe / Beta" }
     ],
-    demoUrl: "https://mutual-fund-diversification-simulat.vercel.app",
-    githubUrl: "https://github.com/helloSayanDeb/Mutual-Fund-Diversification-Simulator",
+    demoUrl: "https://arthadvisor.vercel.app/",
+    githubUrl: "https://github.com/helloSayanDeb/ArthaDvisor",
     highlights: ["Quantitative Risk Engine", "Client-Side Monte Carlo"]
   }
 ];
