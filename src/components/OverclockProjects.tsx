@@ -330,35 +330,59 @@ export function OverclockProjects({ projects }: OverclockProjectsProps) {
                   </div>
                 </div>
 
-                <div className="oc-card-actions">
-                  {project.demoUrl && (
-                    <a
-                      href={project.demoUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="oc-btn oc-btn-sm"
-                    >
-                      {project.demoUrl.includes('github') ? 'Codebase ↗' : 'Launch Demo ↗'}
-                    </a>
-                  )}
-                  {project.githubUrl && !project.demoUrl?.includes('github') && (
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="oc-btn oc-btn-ghost oc-btn-sm"
-                    >
-                      GitHub ↗
-                    </a>
-                  )}
-                  <Link
-                    href={`/project/${project.id}`}
-                    scroll={false}
-                    className="oc-btn oc-btn-ghost oc-btn-sm"
-                  >
-                    Dossier →
-                  </Link>
-                </div>
+                
+<div className="oc-card-actions">
+  {project.demoUrl && (
+    project.demoUrl.includes('github') && project.isPrivate ? (
+      <span
+        className="oc-btn oc-btn-ghost oc-btn-sm"
+        style={{ opacity: 0.85, cursor: 'default' }}
+      >
+        Codebase (Private) 🔒
+      </span>
+    ) : (
+      <a
+        href={project.demoUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="oc-btn oc-btn-sm"
+      >
+        {project.demoUrl.includes('github')
+          ? 'Codebase ↗'
+          : 'Launch Demo ↗'}
+      </a>
+    )
+  )}
+
+  {project.githubUrl && !project.demoUrl?.includes('github') && (
+    project.isPrivate ? (
+      <span
+        className="oc-btn oc-btn-ghost oc-btn-sm"
+        style={{ opacity: 0.85, cursor: 'default' }}
+      >
+        Codebase (Private) 🔒
+      </span>
+    ) : (
+      <a
+        href={project.githubUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="oc-btn oc-btn-ghost oc-btn-sm"
+      >
+        GitHub ↗
+      </a>
+    )
+  )}
+
+  <Link
+    href={`/project/${project.id}`}
+    scroll={false}
+    className="oc-btn oc-btn-ghost oc-btn-sm"
+  >
+    Dossier →
+  </Link>
+</div>
+
               </div>
             </article>
           );
