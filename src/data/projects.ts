@@ -89,31 +89,31 @@ export const projects: Project[] = [
     highlights: ["Academic Publishing Gateway", "Continuous Git Deployments"]
   },
   {
-    id: 7,
-    title: "IoT Schematic Canvas & Firmware Validator",
-    version: "v1.0.0",
-    projectNumber: "07/07",
-    issueTag: "CHAPTER 07 // HARDWARE & EDA",
-    category: "Hardware Tooling / EDA",
+    id: 4,
+    title: "ArthaDvisor",
+    version: "v2.0.0",
+    projectNumber: "04/07",
+    issueTag: "CHAPTER 04 // QUANT & FINTECH",
+    category: "Quant & Financial Modeling",
     featured: false,
-    shortDescription: "Browser-based EDA tool for interactive IoT sensor circuit diagramming, pinout verification, and firmware header generation.",
-    fullDescription: "Developed at the intersection of Electronics & Communication Engineering and Web technologies. Enables engineers to draft microcontroller schematics (ESP32, STM32, Arduino), verify pinout and bus conflicts, and export firmware pin definitions before etching or breadboarding.",
+    shortDescription: "Quantitative investment portfolio simulator analyzing asset allocation, Sharpe ratio, and sector overlap.",
+    fullDescription: "A financial simulation tool that evaluates user mutual fund allocations against benchmark indices. Computes volatility, correlation matrices, portfolio beta, and sector overexposure to model realistic risk-adjusted returns.",
     features: [
-      "Interactive 2D HTML5 Canvas schematic wiring and grid snapping",
-      "Microcontroller pinout conflict detection (GPIO, I2C, SPI, ADC)",
-      "Sensor library: I2C OLEDs, BME280, IMUs, ultrasonic sensors",
-      "Instant C/C++ firmware pin definition header generation",
-      "Bill of Materials (BOM) export"
+      "Monte Carlo simulation with 10,000 statistical trial paths",
+      "Dynamic Sharpe ratio, Sortino ratio, and max drawdown calculations",
+      "Inter-fund holding overlap analysis across equity sectors",
+      "Interactive weight rebalancing slider matrix",
+      "Stress-testing against historical market shock scenarios"
     ],
-    techStack: ["React", "TypeScript", "HTML5 Canvas", "Tailwind CSS", "Embedded C++ Mappings"],
+    techStack: ["Next.js", "TypeScript", "Chart.js", "Math.js", "Tailwind CSS"],
     stats: [
-      { label: "Conflict Checks", value: "Real-time" },
-      { label: "Domain", value: "ECE + Web" },
-      { label: "Export", value: "C++ Header" }
+      { label: "Monte Carlo", value: "10k runs" },
+      { label: "Computation", value: "Client-Side" },
+      { label: "Metrics", value: "Sharpe / Beta" }
     ],
-    demoUrl: "https://custom-eda-iot.vercel.app",
-    githubUrl: "https://github.com/helloSayanDeb/custom-eda-iot",
-    highlights: ["ECE Hardware Synergy", "Interactive Canvas Engine"]
+    demoUrl: "https://arthadvisor.vercel.app/",
+    githubUrl: "https://github.com/helloSayanDeb/ArthaDvisor",
+    highlights: ["Quantitative Risk Engine", "Client-Side Monte Carlo"]
   },
   {
     id: 5,
@@ -169,33 +169,33 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/helloSayanDeb/BIPSS",
     isPrivate: true,
     highlights: ["Biomedical Sensor Fusion", "Android GATT Engine"]
-  },
+  },  
   {
-    id: 4,
-    title: "ArthaDvisor",
-    version: "v2.0.0",
-    projectNumber: "04/07",
-    issueTag: "CHAPTER 04 // QUANT & FINTECH",
-    category: "Quant & Financial Modeling",
+    id: 7,
+    title: "IoT Schematic Canvas & Firmware Validator",
+    version: "v1.0.0",
+    projectNumber: "07/07",
+    issueTag: "CHAPTER 07 // HARDWARE & EDA",
+    category: "Hardware Tooling / EDA",
     featured: false,
-    shortDescription: "Quantitative investment portfolio simulator analyzing asset allocation, Sharpe ratio, and sector overlap.",
-    fullDescription: "A financial simulation tool that evaluates user mutual fund allocations against benchmark indices. Computes volatility, correlation matrices, portfolio beta, and sector overexposure to model realistic risk-adjusted returns.",
+    shortDescription: "Browser-based EDA tool for interactive IoT sensor circuit diagramming, pinout verification, and firmware header generation.",
+    fullDescription: "Developed at the intersection of Electronics & Communication Engineering and Web technologies. Enables engineers to draft microcontroller schematics (ESP32, STM32, Arduino), verify pinout and bus conflicts, and export firmware pin definitions before etching or breadboarding.",
     features: [
-      "Monte Carlo simulation with 10,000 statistical trial paths",
-      "Dynamic Sharpe ratio, Sortino ratio, and max drawdown calculations",
-      "Inter-fund holding overlap analysis across equity sectors",
-      "Interactive weight rebalancing slider matrix",
-      "Stress-testing against historical market shock scenarios"
+      "Interactive 2D HTML5 Canvas schematic wiring and grid snapping",
+      "Microcontroller pinout conflict detection (GPIO, I2C, SPI, ADC)",
+      "Sensor library: I2C OLEDs, BME280, IMUs, ultrasonic sensors",
+      "Instant C/C++ firmware pin definition header generation",
+      "Bill of Materials (BOM) export"
     ],
-    techStack: ["Next.js", "TypeScript", "Chart.js", "Math.js", "Tailwind CSS"],
+    techStack: ["React", "TypeScript", "HTML5 Canvas", "Tailwind CSS", "Embedded C++ Mappings"],
     stats: [
-      { label: "Monte Carlo", value: "10k runs" },
-      { label: "Computation", value: "Client-Side" },
-      { label: "Metrics", value: "Sharpe / Beta" }
+      { label: "Conflict Checks", value: "Real-time" },
+      { label: "Domain", value: "ECE + Web" },
+      { label: "Export", value: "C++ Header" }
     ],
-    demoUrl: "https://arthadvisor.vercel.app/",
-    githubUrl: "https://github.com/helloSayanDeb/ArthaDvisor",
-    highlights: ["Quantitative Risk Engine", "Client-Side Monte Carlo"]
+    demoUrl: "https://custom-eda-iot.vercel.app",
+    githubUrl: "https://github.com/helloSayanDeb/custom-eda-iot",
+    highlights: ["ECE Hardware Synergy", "Interactive Canvas Engine"]
   }
 ];
 
